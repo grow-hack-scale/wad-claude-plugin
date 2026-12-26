@@ -6,5 +6,9 @@
   "author": { "name": "We Are Distributed", "url": "https://wearedistributed.org" },
   "homepage": "https://wearedistributed.org",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://wearedistributed.org/docs/find-jobs-with-claude",
+  "privacyPolicyUrl": "https://wearedistributed.org/legal/privacy-policy",
+  "termsOfServiceUrl": "https://wearedistributed.org/legal/terms-of-service",
   "keywords": ["jobs", "remote work", "job search", "salary", "careers"]
 }
