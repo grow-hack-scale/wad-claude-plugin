@@ -5,9 +5,11 @@
   "description": "Find jobs you can apply for from where you live, see what they pay, and check the ad before you apply.",
   "author": { "name": "We Are Distributed", "url": "https://wearedistributed.org" },
   "homepage": "https://wearedistributed.org",
+  "repository": "https://github.com/grow-hack-scale/wad-claude-plugin",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://wearedistributed.org/docs/find-jobs-with-claude",
+  "supportUrl": "https://wearedistributed.org/docs",
   "privacyPolicyUrl": "https://wearedistributed.org/legal/privacy-policy",
   "termsOfServiceUrl": "https://wearedistributed.org/legal/terms-of-service",
   "keywords": ["jobs", "remote work", "job search", "salary", "careers"]
