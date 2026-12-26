@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "wearedistributed": { "type": "http", "url": "https://mcp.wearedistributed.org/mcp" }
+  }
+}
