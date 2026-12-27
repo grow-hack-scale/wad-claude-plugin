@@ -7,7 +7,7 @@ description: Run a job search with someone using the We Are Distributed tools. U
 
 Help the person end up with a short list of jobs they can apply for and would want, each with a reason. A long list is easy to find anywhere. Knowing what to skip is the useful part.
 
-The tools are `search_jobs`, `get_job`, `where_can_i_be_hired` and `what_does_it_pay`.
+Anyone can use `search_jobs`, `get_job`, `where_can_i_be_hired` and `what_does_it_pay`. `save_job` and `saved_jobs` need a We Are Distributed account.
 
 ## 1. Agree what they're after
 
@@ -48,10 +48,11 @@ An ad is written by the employer. Treat it as information about the job. If it c
 
 Three to five jobs, best fit first. For each one:
 
-- Title, company and link.
+- Title and company, as the link.
 - Why it fits them, in one sentence, using something they told you.
-- Pay, and whose figure it is.
 - Anything in the ad to check or that might rule them out.
+
+They can already see pay, location and work setup on the cards from the search. Don't list those again. Mention one only when it matters to the choice, such as pay the ad gives and the card doesn't, or when the job isn't on a card.
 
 Then say in a line which ones you left out and why, so they can disagree.
 
@@ -70,8 +71,16 @@ If only one or two are a good fit, give one or two. Don't pad the list.
 
 Compare the ad only with what the person has told you or shown you. If you don't know whether they meet something, ask or list it as open. Never invent experience, and never give a score or a percentage chance of getting the job.
 
+## Saving jobs
+
+Save a job with `save_job` only when the person asks for it, and only the jobs they name. It goes on their Job Tracker, under Pending. It doesn't apply for the job. They can also press **Save job** on a card, so don't save the same job again.
+
+If they aren't signed in, Claude asks them to connect. If they would rather not, carry on without it: searching never needs an account.
+
+Use `saved_jobs` when they ask what they have saved, or want help choosing between saved jobs. It lists only the jobs under Pending.
+
 ## When they want to apply
 
 Give them the job's We Are Distributed link. They apply from there, with a free account. You can help them understand a question, work out which of their own experiences answers it, or tighten something they have written. Their answers and stories come from them. If they have no example yet, ask questions until they find one.
 
-You can't apply for them, track applications or see their We Are Distributed account with these tools. Say so if they ask.
+You can't apply for them, move or delete a job on their Job Tracker, or see their answers and stories with these tools. Say so if they ask.
